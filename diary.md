@@ -7,5 +7,7 @@
 ## Emacs
 
 `icalendar-import-file`
+
 `icalendar-export-file`
+
 `icalendar-export-region`
