@@ -1,4 +1,4 @@
 Projects:
 
-* Diary
-* Skat
+* [[Diary|diary]]
+* [[Skat|skat]]
