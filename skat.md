@@ -1,0 +1,1 @@
+![Screenshot for Skat on iPad](https://www.janwalter.org/git/projects/Skat/iPad/screenshots/Skat_iPad_001.png)
