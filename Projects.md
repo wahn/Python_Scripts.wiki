@@ -1,0 +1,4 @@
+Projects:
+
+* Diary
+* Skat
